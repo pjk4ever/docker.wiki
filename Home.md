@@ -24,3 +24,8 @@ apt-get update && apt-get install vim  --> install โปรแกรท vim
 ***
 
 git clone https://github.com/KarnYong/react-basic
+
+
+***
+
+docker build --tag react-basic:0.1 .  --> สร้าง image มี tag 0.1, image ชื่อ react-basic
