@@ -3,3 +3,7 @@ command
 docker ps   --> มีคอนเทนเนอร์ตัวไหนบ้างที่รันอยู่
 
 docker run --name web -p 8000:80 -d nginx   -->   --name ตั้งชื่อ,  -d รัน background image name
+
+docker exec -it web bash  --> remote เข้าไปที่เครื่อง web
+
+apt-get update && apt-get install vim  --> install โปรแกรท vim
