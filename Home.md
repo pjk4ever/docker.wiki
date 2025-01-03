@@ -10,6 +10,8 @@ docker stop web  --> เพื่อ stop container ชื่อ web
 
 docker kill web  --> เพื่อ stop container แบบส่ง signal kill 
 
+docker rm web  --> เพื่อ remove ทิ้งแล้วเราจะได้ทรัพยากรกลับมา
+
 docker run --name web -p 8000:80 -d nginx   -->   --name ตั้งชื่อ,  -d รัน background image name
 
 docker start web --> ทำการ start container web
