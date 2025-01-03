@@ -6,6 +6,10 @@ docker ps -a --> เพื่อตรวจสอบสถานะ docker
 
 docker start web  --> เพื่อ start container ชื่อ web
 
+docker stop web  --> เพื่อ stop container ชื่อ web
+
+docker kill web  --> เพื่อ stop container แบบส่ง signal kill 
+
 docker run --name web -p 8000:80 -d nginx   -->   --name ตั้งชื่อ,  -d รัน background image name
 
 docker start web --> ทำการ start container web
