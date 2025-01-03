@@ -19,3 +19,8 @@ docker start web --> ทำการ start container web
 docker exec -it web bash  --> remote เข้าไปที่เครื่อง web
 
 apt-get update && apt-get install vim  --> install โปรแกรท vim
+
+
+***
+
+git clone https://github.com/KarnYong/react-basic
